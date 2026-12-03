@@ -178,7 +178,7 @@ render_header('Venues & courts');
   </div>
 
   <div class="card">
-    <h3><?= $editCourt ? 'Edit court' : 'Add pickleball court' ?></h3>
+    <h3><?= $editCourt ? 'Edit court' : 'Add court' ?></h3>
     <?php if (!$venues): ?>
       <p class="mute">Create a venue first.</p>
     <?php else: ?>

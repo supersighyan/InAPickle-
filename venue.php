@@ -32,7 +32,7 @@ render_header($venue['name']);
   <?= render_photo($venue['photo'], 'cover-img', $venue['name']) ?>
   <div class="cap">
     <h1><?= esc($venue['name']) ?></h1>
-    <div class="mute">📍 <?= esc($venue['location']) ?> · <?= count($courts) ?> pickleball court<?= count($courts) === 1 ? '' : 's' ?></div>
+    <div class="mute">📍 <?= esc($venue['location']) ?> · <?= count($courts) ?> court<?= count($courts) === 1 ? '' : 's' ?></div>
   </div>
 </div>
 

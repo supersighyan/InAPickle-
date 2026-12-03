@@ -98,7 +98,7 @@ render_header('My profile');
     </div>
     <?php if ($user['role'] === 'player'): ?>
       <label>
-        Pickleball skill level
+        Skill level
         <select name="skill_level"><?= list_options(SKILL_LEVELS, $user['skill_level']) ?></select>
       </label>
     <?php endif; ?>

@@ -39,8 +39,7 @@ if (!$isSearching) {
 
 ob_start();
 ?>
-  <span class="tag">PICKLEBALL ONLY</span>
-  <h1>Find a pickleball court near you</h1>
+  <h1>Find a court to play near you</h1>
   <p>Reserve local courts by the hour, or jump into an open play game and meet your next doubles partner.</p>
   <form class="search stack" method="get">
     <div class="row">
@@ -61,7 +60,7 @@ ob_start();
   </form>
 <?php
 $heroHtml = ob_get_clean();
-render_header('Pickleball courts', '', $heroHtml);
+render_header('Find a court', '', $heroHtml);
 ?>
 
 <?php if ($venues): ?>
